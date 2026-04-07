@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Popcorn Picks</title>
+  <link rel="stylesheet" href="styles/base.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="logo-container">
+      <img src="img/Screenshot 2025-11-06 at 10.32.25 AM.png" alt="Popcorn Picks logo" class="logo" />
+      <h1>POPCORN PICKS</h1>
+    </div>
+    <nav>
+      <a href="index.html" class="favorites">Home</a>
+      <a href="favorites.html" class="favorites">🤍 Favorites</a>
+      <a href="suggest.html" class="favorites">Suggest a Movie</a>
+    </nav>
+    
+  </header>
+
+  <main>
+    <section class="search-section">
+      <form id="search-form" class="search-form">
+        <label for="search-input">Search:</label>
+        <input type="text" id="search-input" name="search" placeholder="Enter a movie title" required />
+        <select id="filter-dropdown">
+          <option value="all">All Genres</option>
+          <option value="action">Action</option>
+          <option value="comedy">Comedy</option>
+          <option value="drama">Drama</option>
+          <option value="sci-fi">Sci-Fi</option>
+          <option value="fantasy">Fantasy</option>
+          <option value="horror">Horror</option>
+          <option value="animation">Animation</option>
+          <option value="adventure">Adventure</option>
+          <option value="thriller">Thriller</option>
+          <option value="crime">Crime</option>
+          <option value="romance">Romance</option>
+        </select>
+        
+      </form>
+    </section>
+
+    <section class="movies-grid" id="movies-grid"></section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Popcorn Picks. All rights reserved.</p>
+  </footer>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

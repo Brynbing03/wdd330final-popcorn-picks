@@ -1,0 +1,328 @@
+/* === COLOR VARIABLES === */
+:root {
+    --primary-color: #C9B1C4;   /* Background color */
+    --secondary-color: #78346C; /* Header and accents */
+    --accent-color: #EEC63C;    /* Highlight color */
+    --text-color: #BF1D1D;      /* Text and titles */
+    --font-family: 'Poppins', sans-serif;
+  }
+  
+  /* === BASE STYLES === */
+  body {
+    font-family: var(--font-family);
+    background-color: var(--primary-color);
+    color: var(--text-color);
+    margin: 0;
+    padding: 0;
+  }
+  
+  /* === HEADER === */
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--secondary-color);
+    color: white;
+    padding: 1rem 2rem;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+  }
+  
+  .logo-section {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+  }
+  
+/* Logo styling */
+.logo {
+    height: 80px; /* adjust this number to make it larger (try 100px or 120px) */
+    width: auto;  /* keeps proportions correct */
+    object-fit: contain; /* ensures it doesn’t stretch or crop */
+    margin-right: 1rem;  /* space between logo and title */
+    
+  }
+  
+  .header h1 {
+    font-size: 1.8rem;
+    margin: 0;
+  }
+  
+  .favorites {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-weight: 600;
+  }
+  .favorites h2,
+  .favorites-section h2 {
+    text-align: center;
+  }
+  .heart {
+    color: var(--accent-color);
+    font-size: 1.4rem;
+  }
+  
+  /* === SEARCH SECTION === */
+  .search-section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    padding: 1.5rem;
+  }
+  
+  .search-section label {
+    font-weight: 600;
+    color: var(--secondary-color);
+  }
+  
+  .search-section input,
+  .search-section select {
+    padding: 0.5rem;
+    border: 2px solid var(--secondary-color);
+    border-radius: 5px;
+    font-family: var(--font-family);
+  }
+  
+  /* === MOVIE GRID === */
+  .movie-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+    padding: 2rem;
+  }
+  
+  .movie-card {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    text-align: center;
+    padding: 1rem;
+    transition: transform 0.2s ease;
+    position: relative;
+  }
+  
+  .movie-card:hover {
+    transform: scale(1.03);
+  }
+
+  .movie-content {
+    position: relative;
+  }
+
+  .favorite-btn {
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    background: rgba(255, 255, 255, 0.9);
+    border: none;
+    border-radius: 50%;
+    width: 35px;
+    height: 35px;
+    font-size: 1.2rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s ease;
+    z-index: 10;
+  }
+
+  .favorite-btn:hover {
+    background: white;
+    transform: scale(1.1);
+  }
+  
+  .poster {
+    background-color: var(--accent-color);
+    height: 150px;
+    border-radius: 10px;
+    margin-bottom: 1rem;
+  }
+  
+  .movie-card h3 {
+    margin: 0.5rem 0 0;
+    color: var(--secondary-color);
+  }
+  
+  .movie-card p {
+    margin: 0;
+    color: var(--text-color);
+  }
+
+  /* ------------------------------
+   POPCORN PICKS COLOR UPDATES
+   ------------------------------ */
+
+/* Color palette */
+:root {
+  --primary-color: #e1c6eb;
+  --secondary-color: #788cbd;
+  --accent-color: #093871;
+  --text-color: #3b104b;      /* Main text */
+    --font-family: 'Poppins', sans-serif;
+  }
+  
+  /* Set background color and base font */
+  body {
+    background-color: var(--primary-color);
+    font-family: var(--font-family);
+    color: var(--text-color);
+    margin: 0;
+    padding: 0;
+  }
+  
+  /* Header styling */
+  header {
+    background-color: var(--secondary-color);
+    color: var(--accent-color);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem 2rem;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+  }
+  
+  /* Site title (POPCORN PICKS) */
+  header h1 {
+    color: var(--accent-color);
+    font-size: 1.8rem;
+    font-weight: 600;
+    margin: 0;
+  }
+  
+  /* Favorites link or button */
+/* Favorites link or button */
+.favorites {
+    color: var(--accent-color); /* Yellow text */
+    font-weight: 500;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    cursor: pointer;
+  }
+  
+  /* Heart icon color */
+  .favorites .heart {
+    color: black; /* Black heart */
+    transition: transform 0.2s ease;
+  }
+  
+  .favorites .heart:hover {
+    transform: scale(1.1);
+  }
+  
+  
+/* === SUGGEST FORM STYLES === */
+
+.form-section {
+  max-width: 600px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+}
+
+.form-section h2 {
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+  text-align: center;
+  color: var(--secondary-color);
+}
+
+.form-intro {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: #555;
+}
+
+.form-group {
+  margin-bottom: 1rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  font-weight: 600;
+  margin-bottom: 0.3rem;
+}
+
+.required {
+  color: #c0392b;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  padding: 0.6rem 0.8rem;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-family: var(--font-family);
+  font-size: 1rem;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: var(--secondary-color);
+  box-shadow: 0 0 0 2px rgba(120, 140, 189, 0.25);
+}
+
+.error-message {
+  margin: 0.3rem 0 0;
+  font-size: 0.85rem;
+  color: #c0392b;
+  min-height: 1em; /* reserve space so layout doesn't jump */
+}
+
+.success-message {
+  margin-top: 1rem;
+  font-size: 0.95rem;
+  color: #2e7d32;
+  text-align: center;
+}
+
+.submit-btn {
+  margin-top: 0.5rem;
+  width: 100%;
+  padding: 0.8rem 1rem;
+  border-radius: 6px;
+  border: none;
+  background-color: var(--accent-color);
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.submit-btn:hover {
+  background-color: var(--secondary-color);
+  transform: translateY(-1px);
+}
+
+.submit-btn:active {
+  transform: translateY(0);
+}
+
+
+/* ========= FADE-IN ANIMATION FOR MOVIE CARDS ========= */
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.movie-card {
+  opacity: 0;               /* Start invisible */
+  animation: fadeIn 0.9s ease forwards;
+}
